@@ -1,0 +1,35 @@
+[
+  {
+    "typeId": 1,
+    "topic": "Array and Hashing",
+    "problems": [
+      {
+        "id": 101,
+        "title": "Two Sum",
+        "href": "two-sum",
+        "difficulty": "Easy"
+      },
+      {
+        "id": 102,
+        "title": "Best Time to Buy and Sell Stock",
+        "href": "best-time-to-buy-and-sell-stock"
+      }
+    ]
+  },
+  {
+    "typeId": 2,
+    "topic": "Two Pointers",
+    "problems": [
+      {
+        "id": 201,
+        "title": "Container With Most Water",
+        "href": "container-with-most-water"
+      },
+      {
+        "id": 202,
+        "title": "Trapping Rain Water",
+        "href": "trapping-rain-water"
+      }
+    ]
+  }
+]

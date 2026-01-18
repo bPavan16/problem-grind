@@ -1,0 +1,136 @@
+.settings-container {
+  padding: 32px;
+  max-width: 100%;
+  margin: 0 auto;
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.settings-header {
+  margin-bottom: 32px;
+}
+
+.page-title {
+  color: white;
+  margin: 0;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  background: linear-gradient(to right, #fff, #a3a3a3);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.page-subtitle {
+  color: #737373;
+  margin: 8px 0 0 0;
+  font-size: 14px;
+}
+
+.settings-card {
+  background: var(--color-dark-card);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-group label {
+  color: #e5e5e5;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.input-field-wrapper {
+  position: relative;
+}
+
+.settings-input {
+  width: 100%;
+  padding: 14px 16px;
+  padding-right: 44px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+  font-family: inherit;
+}
+
+.settings-input:focus {
+  background: rgba(0, 0, 0, 0.4);
+  border-color: var(--color-brand);
+  box-shadow: 0 0 0 4px rgba(255, 161, 22, 0.1);
+}
+
+.input-icon {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #525252;
+  pointer-events: none;
+  transition: color 0.2s;
+  display: flex;
+}
+
+.settings-input:focus + .input-icon {
+  color: var(--color-brand);
+}
+
+.input-hint {
+  color: #525252;
+  font-size: 12px;
+}
+
+.save-button {
+  align-self: flex-start;
+  background: white;
+  color: black;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.save-button:hover {
+  background: #f0f0f0;
+  transform: translateY(-1px);
+}
+
+.save-button:active {
+  transform: translateY(0);
+}
+
+.save-button.success {
+  background: #10b981;
+  color: white;
+  pointer-events: none;
+}
